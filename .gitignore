@@ -1,0 +1,20 @@
+# Sistema operativo ed editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Segreti e file d'ambiente (non devono mai finire qui)
+.env
+.env.*
+*.pem
+*.key
+id_*
+
+# Archivi e file temporanei
+*.zip
+*.tar.gz
+*.log
+tmp/
